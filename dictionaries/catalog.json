@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "language": "ja",
+      "name": "Japanese",
+      "sourceUrl": "https://bond-lab.github.io/wnja/eng/downloads.html",
+      "file": "wordnet-ja-v1.zip",
+      "bytes": 10797500,
+      "sha256": "f6029e088956f4301416694b45a905abd58afedc2d12e24ee548e3730e4c9521"
+    },
+    {
+      "language": "es",
+      "name": "Spanish",
+      "sourceUrl": "https://adimen.ehu.eus/web/MCR",
+      "file": "wordnet-es-v1.zip",
+      "bytes": 12084550,
+      "sha256": "cf874cbbbb4524157ded92ce043ec65e0db1450a759c4622a44287757c5744d6"
+    },
+    {
+      "language": "de",
+      "name": "German",
+      "sourceUrl": "https://github.com/hdaSprachtechnologie/odenet/tree/v1.4",
+      "file": "wordnet-de-v1.zip",
+      "bytes": 4823231,
+      "sha256": "2e5a43f3cc14bd284a7067ac0398f6208e6cf8f5f3dc6f3aaf396c46ac6dc588"
+    }
+  ]
+}
